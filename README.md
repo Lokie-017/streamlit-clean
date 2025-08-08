@@ -1,3 +1,23 @@
+---
+title: Streamlit Demo
+emoji: 📊
+colorFrom: blue
+colorTo: green
+sdk: streamlit
+sdk_version: "1.32.0"
+app_file: app.py
+pinned: false
+---
+
+# Streamlit Demo App
+
+This is my machine learning project deployed with Streamlit on Hugging Face Spaces.
+
+
+
+
+
+
 # Interactive Web App with Streamlit and Scikit-learn
 Explore different datasets and classifier. This tutorial should demonstrate how easy interactive web applications can be build with *streamlit*. Streamlit lets you create apps for your machine learning projects with simple Python scripts. See official [streamlit website](https://www.streamlit.io/) for more info.
 
@@ -18,5 +38,5 @@ pip install matplotlib
 ## Usage
 Run
 ```console
-streamlit run main.py
+streamlit run streamlit_app.py
 ```
